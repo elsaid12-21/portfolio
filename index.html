@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ahmed Mohamed | Flutter + AI Portfolio</title>
+  <meta name="description" content="Ahmed Mohamed Gomaa — Flutter developer building AI-powered mobile products." />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Favicon inline -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%2323d5c9'/%3E%3Cstop offset='1' stop-color='%237c5cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0f14'/%3E%3Cpath d='M18 44 30 18h7l11 26h-8l-2-5H28l-2 5h-8zm12-12h7.7L33.8 22l-3.8 10z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="navWrap">
+    <nav class="nav container">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="mark" aria-hidden="true">
+          <!-- logo -->
+          <svg width="34" height="34" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none">
+            <defs>
+              <linearGradient id="lg" x1="10" y1="10" x2="54" y2="54" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#23d5c9"/><stop offset="1" stop-color="#7c5cff"/>
+              </linearGradient>
+            </defs>
+            <rect x="7" y="7" width="50" height="50" rx="16" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.10)"/>
+            <path d="M18 44 30 18h7l11 26h-8l-2-5H28l-2 5h-8zm12-12h7.7L33.8 22l-3.8 10z" fill="url(#lg)"/>
+            <circle cx="49" cy="18" r="3.2" fill="url(#lg)"/>
+          </svg>
+        </span>
+        <span class="brandText">Ahmed Mohamed</span>
+      </a>
+
+      <div class="navLinks" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#focus">Focus</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Work</a>
+        <a href="#contact" class="pill">Contact</a>
+      </div>
+
+      <button class="navToggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <div class="heroLeft">
+        <div class="heroKicker reveal">
+          <span class="dot"></span>
+          Flutter + AI Developer
+        </div>
+
+        <h1 class="heroTitle reveal">
+          I build <span class="grad">fast</span>, <span class="grad2">clean</span> mobile apps
+          enhanced with <span class="grad">AI</span>.
+        </h1>
+
+        <p class="heroSub reveal">
+          AI graduate focused on shipping real Flutter products, integrating AI features like document understanding,
+          content generation, and assistant-like UX, with a product-first mindset and scalable architecture.
+        </p>
+
+        <div class="heroCTA reveal">
+          <a class="btn primary magnetic" href="#contact">Contact me</a>
+          <a class="btn ghost magnetic" href="#work">See work</a>
+          <a class="btn ghost magnetic" href="https://linkedin.com/in/ahmed-elsaid-a9167b233" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+
+        <div class="chips reveal">
+          <span>Flutter</span>
+          <span>AI Integration</span>
+          <span>REST APIs</span>
+          <span>Product Thinking</span>
+        </div>
+      </div>
+
+      <div class="heroRight reveal">
+        <!-- Bento card -->
+        <div class="bento">
+          <div class="card big glowBorder">
+            <div class="miniTitle">Quick Profile</div>
+            <div class="profileTop">
+              <div class="avatar">A</div>
+              <div>
+                <div class="name">Ahmed Mohamed Gomaa</div>
+                <div class="role">AI Graduate • Flutter Developer</div>
+              </div>
+            </div>
+
+            <div class="stats">
+              <div class="stat">
+                <div class="k">Location</div>
+                <div class="v">Mansoura, Egypt</div>
+              </div>
+              <div class="stat">
+                <div class="k">Core</div>
+                <div class="v">Flutter + AI</div>
+              </div>
+            </div>
+
+            <div class="quote">
+              Building apps that feel smooth, look premium, and actually solve problems.
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="miniTitle">Contact</div>
+            <div class="contactMini">
+              <a href="mailto:Ahmed3285645@gmail.com">Ahmed3285645@gmail.com</a>
+              <a href="tel:+201025089083">01025089083</a>
+              <a href="https://wa.me/201111882369" target="_blank" rel="noreferrer">WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="miniTitle">Currently</div>
+            <div class="miniText">
+              Building Flutter apps that embed AI flows:
+              upload → understand → generate → interact.
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="miniTitle">Strengths</div>
+            <div class="miniText">
+              Clean structure • performance • UX • real integrations • shipping mindset.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container" id="about">
+      <div class="sectionHead reveal">
+        <h2>About</h2>
+        <p>Not a buzzword bio. A clear story.</p>
+      </div>
+
+      <div class="aboutGrid">
+        <div class="card aboutCard reveal">
+          <div class="miniTitle">Who I am</div>
+          <h3>I’m an AI graduate who ships with Flutter.</h3>
+          <p class="muted">
+            I chose Flutter because I like building real products fast without sacrificing structure.
+            I focus on clean architecture, smooth UI, and performance that feels premium.
+          </p>
+        </div>
+
+        <div class="card aboutCard reveal">
+          <div class="miniTitle">What I do</div>
+          <h3>Flutter + AI Integration</h3>
+          <p class="muted">
+            I integrate AI into apps to automate workflows and create “smart” experiences.
+            Think: document understanding, generating study content, and assistant-like chat inside the app.
+          </p>
+        </div>
+
+        <div class="card aboutCard reveal">
+          <div class="miniTitle">How I think</div>
+          <h3>Product-first engineering</h3>
+          <p class="muted">
+            I care about outcomes: what the user needs, what loads fast, and what scales.
+            I prefer readable code, consistent patterns, and features that actually matter.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOCUS -->
+    <section class="section container" id="focus">
+      <div class="sectionHead reveal">
+        <h2>Focus</h2>
+        <p>What I’m intentionally getting better at.</p>
+      </div>
+
+      <div class="focusGrid">
+        <div class="focusItem reveal">
+          <div class="badge">01</div>
+          <h3>Flutter Architecture</h3>
+          <p>Reusable components, clean layers, scalable navigation, and maintainable state patterns.</p>
+        </div>
+
+        <div class="focusItem reveal">
+          <div class="badge">02</div>
+          <h3>AI in Real Products</h3>
+          <p>LLM features inside apps: generation, summarization, Q&A, and automated workflows.</p>
+        </div>
+
+        <div class="focusItem reveal">
+          <div class="badge">03</div>
+          <h3>API & Integration</h3>
+          <p>Auth, usage limits, secure requests, file uploads, and stable client-server communication.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section container" id="skills">
+      <div class="sectionHead reveal">
+        <h2>Skills</h2>
+        <p>Short and honest. The tools I actually use.</p>
+      </div>
+
+      <div class="skillGrid">
+        <div class="skillCard reveal">
+          <h3>Flutter</h3>
+          <ul>
+            <li>UI building, responsive layouts</li>
+            <li>Performance mindset, smooth UX</li>
+            <li>Clean architecture patterns</li>
+            <li>State management experience</li>
+          </ul>
+        </div>
+
+        <div class="skillCard reveal">
+          <h3>AI Integration</h3>
+          <ul>
+            <li>LLM-powered features inside apps</li>
+            <li>Document processing flows</li>
+            <li>Prompting + output shaping</li>
+            <li>UX for AI interactions</li>
+          </ul>
+        </div>
+
+        <div class="skillCard reveal">
+          <h3>Backend & APIs</h3>
+          <ul>
+            <li>REST APIs, authentication</li>
+            <li>File upload & data handling</li>
+            <li>Connecting Flutter to services</li>
+            <li>Practical security awareness</li>
+          </ul>
+        </div>
+
+        <div class="skillCard reveal">
+          <h3>Professional</h3>
+          <ul>
+            <li>Product thinking</li>
+            <li>Clear communication</li>
+            <li>Fast learning & iteration</li>
+            <li>Delivering clean outcomes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section container" id="work">
+      <div class="sectionHead reveal">
+        <h2>Work</h2>
+        <p>One strong case is better than ten weak screenshots.</p>
+      </div>
+
+      <article class="case reveal">
+        <div class="caseTop">
+          <div>
+            <div class="caseKicker">Graduation Project</div>
+            <h3>Questionary — AI Study Platform</h3>
+            <p class="muted">
+              An AI-powered study platform that turns lecture documents into learning assets,
+              enabling summaries, quizzes, flashcards, and assistant-style guidance.
+            </p>
+          </div>
+
+          <div class="caseChips">
+            <span>Flutter (Client)</span>
+            <span>AI Features</span>
+            <span>APIs</span>
+            <span>Product UX</span>
+          </div>
+        </div>
+
+        <div class="caseGrid">
+          <div class="caseBox">
+            <div class="t">Problem</div>
+            <p class="muted">Students waste time turning PDFs into study material manually.</p>
+          </div>
+          <div class="caseBox">
+            <div class="t">Solution</div>
+            <p class="muted">Upload → extract → generate study content → interactive experience inside the app.</p>
+          </div>
+          <div class="caseBox">
+            <div class="t">Impact</div>
+            <p class="muted">Faster learning workflow, reusable study assets, and a smoother study journey.</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section container" id="contact">
+      <div class="sectionHead reveal">
+        <h2>Contact</h2>
+        <p>Let’s build something useful.</p>
+      </div>
+
+      <div class="contactGrid">
+        <div class="card reveal">
+          <div class="miniTitle">Details</div>
+          <div class="contactList">
+            <a href="mailto:Ahmed3285645@gmail.com"><span>Email</span><b>Ahmed3285645@gmail.com</b></a>
+            <a href="tel:+201025089083"><span>Phone</span><b>01025089083</b></a>
+            <a href="https://wa.me/201111882369" target="_blank" rel="noreferrer"><span>WhatsApp</span><b>01111882369</b></a>
+            <a href="https://linkedin.com/in/ahmed-elsaid-a9167b233" target="_blank" rel="noreferrer"><span>LinkedIn</span><b>ahmed-elsaid-a9167b233</b></a>
+          </div>
+        </div>
+
+        <form class="card reveal" id="contactForm">
+          <div class="miniTitle">Quick message</div>
+
+          <label>
+            <span>Name</span>
+            <input id="fName" type="text" placeholder="Your name" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input id="fEmail" type="email" placeholder="your@email.com" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea id="fMsg" rows="5" placeholder="What do you need?" required></textarea>
+          </label>
+
+          <button class="btn primary magnetic" type="submit">Send</button>
+          <div class="hint" id="hint"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER (fancy, not cheap) -->
+    <footer class="footer">
+      <div class="footerLine"></div>
+      <div class="container footerGrid">
+        <div class="footerLeft">
+          <div class="footerBrand">
+            <span class="markSmall">AM</span>
+            <div>
+              <div class="fName">Ahmed Mohamed</div>
+              <div class="fRole">Flutter + AI Developer</div>
+            </div>
+          </div>
+          <div class="fSmall">© <span id="year"></span> Ahmed Mohamed. All rights reserved.</div>
+        </div>
+
+        <div class="footerRight">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
